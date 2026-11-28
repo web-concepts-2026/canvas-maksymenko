@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Paint</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+    <aside id="sidebar">
+        <button id="drawBtn" class="active" title="Draw">D</button>
+        <button id="eraseBtn" title="Erase">E</button>
+        <button id="undoBtn" title="Undo">↺</button>
+        <button id="clearBtn" title="Clean">C</button>
+    </aside>
+    <main id="workspace">
+        <div id="topbar">
+            <div class="panel">
+                <span>min</span>
+                <input type="range" id="size" min="1" max="50" value="5">
+                <span>max</span>
+            </div>
+            <label class="panel">
+                color
+                <input type="color" id="color" value="#000000">
+            </label>
+        </div>
+        <canvas id="canvas" width="500" height="500"></canvas>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

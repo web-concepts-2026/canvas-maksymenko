@@ -1,0 +1,62 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f2f2f2;
+}
+
+#app {
+    display: flex;
+    gap: 16px;
+    align-items: stretch;
+}
+
+#sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #333;
+}
+
+button {
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    background: #fff;
+    border: 1px solid #333;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button.active {
+    background: #333;
+    color: #fff;
+}
+
+#topbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.panel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    background: #fff;
+    border: 1px solid #333;
+    font-size: 18px;
+}
+
+#size {
+    width: 200px;
+}
+
+canvas {
+    display: block;
+    background: #fff;
+    border: 1px solid #333;
+    cursor: crosshair;
+}
